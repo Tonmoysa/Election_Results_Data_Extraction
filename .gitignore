@@ -16,11 +16,7 @@ dist/
 build/
 *.egg
 
-# Excel / exports (regenerate with script)
-output/
-output_*/
-*.xlsx
-*.xls
+
 
 # Environment & secrets
 .env
